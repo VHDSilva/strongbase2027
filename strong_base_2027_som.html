@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101a18">
+<title>Strong Base 2027</title>
+<style>
+:root{--bg:#101a18;--panel:#192522;--panel2:#21312c;--text:#f3f6f1;--muted:#a8b8ae;--lime:#c8f169;--line:#31443b;--good:#8ed6a0}
+*{box-sizing:border-box} body{margin:0;background:radial-gradient(circle at 90% 0%,#263b31 0,transparent 34%),var(--bg);color:var(--text);font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:760px;margin:auto;padding:24px 16px 48px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-size:12px;letter-spacing:.2em;color:var(--lime);font-weight:800}.year{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--muted);font-size:12px}
+h1{font-size:34px;line-height:1.02;margin:18px 0 8px;letter-spacing:-.04em}.sub{color:var(--muted);margin:0 0 22px;line-height:1.45}
+.hero{background:linear-gradient(135deg,#263c32,#1b2a25);border:1px solid #3a5445;border-radius:22px;padding:20px;margin-bottom:16px}
+.kicker{color:var(--lime);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.hero h2{font-size:23px;margin:8px 0 4px}.hero p{margin:0;color:var(--muted);font-size:14px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:18px}.stat{background:#101a1880;border-radius:14px;padding:12px}.stat b{display:block;font-size:20px}.stat span{font-size:11px;color:var(--muted)}
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:16px 0}.tab{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:12px;padding:11px 4px;font-weight:700}.tab.active{background:var(--lime);color:#172019;border-color:var(--lime)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:17px;margin:13px 0}.card h3{margin:0 0 5px;font-size:18px}.muted{color:var(--muted);font-size:13px;line-height:1.45}.push-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.push{background:var(--panel2);padding:12px;border-radius:13px;text-align:center}.push strong{display:block;font-size:21px}.push small{color:var(--muted)}
+.exercise{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-top:1px solid var(--line)}.exercise:first-of-type{border-top:0}.num{width:30px;height:30px;display:grid;place-items:center;border-radius:10px;background:#31483a;color:var(--lime);font-weight:800;flex:none}.exbody{flex:1}.exbody b{display:block;margin:1px 0 4px}.exbody small{color:var(--muted);line-height:1.4;display:block}.tick{accent-color:var(--lime);width:21px;height:21px;margin:3px 0 0}
+button{font:inherit;cursor:pointer}.primary{width:100%;border:0;border-radius:14px;background:var(--lime);color:#182119;padding:14px;font-weight:850;margin-top:12px}.secondary{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:12px;padding:10px 13px;font-weight:700}.timer{font-size:54px;font-weight:850;letter-spacing:-.05em;margin:8px 0}.timerbox{text-align:center;background:#101a18;border-radius:16px;padding:18px;margin-top:14px}.progress{height:8px;border-radius:20px;background:#34443d;overflow:hidden;margin:12px 0}.bar{height:100%;background:var(--lime);width:0%;transition:width .2s}.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.history{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:12px}.daydot{background:var(--panel2);border-radius:12px;text-align:center;padding:10px 3px}.daydot b{display:block;font-size:12px}.daydot span{font-size:17px}.note{font-size:12px;color:var(--muted);line-height:1.5;margin-top:12px}.foot{text-align:center;color:var(--muted);font-size:11px;margin-top:24px}
+@media(min-width:600px){main{padding:34px 24px 60px}.hero{padding:25px}h1{font-size:42px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><div class="brand">STRONG BASE</div><div class="year">SEU PROTOCOLO · 2027</div></div>
+  <h1>Construa sua<br>base de força.</h1>
+  <p class="sub">10 minutos por dia. Core, glúteos e peitoral. Consistência antes de intensidade.</p>
+  <section class="hero">
+    <div class="kicker">Treino de hoje</div>
+    <h2 id="todayTitle">Seu treino</h2>
+    <p id="todayFocus">Escolha um dia para começar.</p>
+    <div class="stats">
+      <div class="stat"><b>10 min</b><span>por sessão</span></div>
+      <div class="stat"><b>30</b><span>flexões</span></div>
+      <div class="stat"><b>5 dias</b><span>por semana</span></div>
+    </div>
+  </section>
+  <div class="tabs" id="tabs" aria-label="Dias de treino"></div>
+  <section class="card">
+    <div class="row"><div><div class="kicker">Parte 1 · Peitoral</div><h3>30 flexões</h3></div><span class="muted">3 × 10</span></div>
+    <p class="muted">Faça 3 séries de 10 repetições, com pausas curtas e execução controlada. Marque cada série ao concluir.</p>
+    <div class="push-grid">
+      <label class="push"><input class="tick pushcheck" type="checkbox" data-set="0"><strong>10</strong><small>1ª série</small></label>
+      <label class="push"><input class="tick pushcheck" type="checkbox" data-set="1"><strong>10</strong><small>2ª série</small></label>
+      <label class="push"><input class="tick pushcheck" type="checkbox" data-set="2"><strong>10</strong><small>3ª série</small></label>
+    </div>
+  </section>
+  <section class="card">
+    <div class="row"><div><div class="kicker">Parte 2 · Estabilidade</div><h3 id="focusTitle">Core + glúteos</h3></div><span class="muted">8 min</span></div>
+    <p class="muted">Cada exercício: 2 ciclos de 40 segundos de trabalho + 20 segundos de troca. Total: 2 minutos por exercício. Bip aos 40 s (troca) e aos 20 s finais (volta ao trabalho).</p>
+    <div id="exerciseList"></div>
+    <div class="timerbox">
+      <div class="kicker" id="timerLabel">Pronto para começar?</div>
+      <div class="timer" id="timer">08:00</div>
+      <div class="muted" id="timerDetail">O cronômetro guia os 8 minutos de estabilidade.</div>
+      <div class="progress"><div class="bar" id="bar"></div></div>
+      <div class="row"><button class="secondary" id="resetTimer">Reiniciar</button><button class="primary" style="width:auto;min-width:145px;margin:0" id="startTimer">Iniciar 8 min</button></div>
+    </div>
+    <button class="primary" id="completeBtn">Concluir treino de hoje</button>
+    <p class="note">Marque o treino como concluído depois de terminar as flexões e os exercícios. O histórico fica salvo neste navegador.</p>
+  </section>
+  <section class="card">
+    <div class="row"><div><div class="kicker">Consistência</div><h3>Semana atual</h3></div><b id="weekCount">0/5 dias</b></div>
+    <div class="history" id="history"></div>
+    <p class="note">O progresso é armazenado localmente no aparelho e navegador em que você abrir este arquivo. Se limpar os dados do navegador ou trocar de aparelho, o histórico pode ser perdido.</p>
+  </section>
+  <section class="card">
+    <div class="kicker">Importante</div>
+    <p class="muted">O protocolo complementa, não substitui, seus treinos de CrossFit e corrida. Se o treino do dia já tiver muitas flexões, supinos ou movimentos de empurrar, reduza ou pule as flexões extras para recuperar bem. Pare se houver dor articular ou lombar; mantenha a técnica e adapte a amplitude.</p>
+  </section>
+  <div class="foot">STRONG BASE 2027 · FORÇA, CONTROLE E CONSISTÊNCIA</div>
+</main>
+<script>
+const plans=[
+ {day:"Segunda",focus:"Core + glúteo médio",ex:[["Dead bug","Deitado, mova braço e perna opostos sem perder o controle da lombar."],["Abdução lateral de quadril","De lado, eleve a perna sem girar a pelve. Faça 20 s de cada lado por ciclo."],["Bird dog","Em quatro apoios, estenda braço e perna opostos sem rodar o tronco."],["Prancha lateral","Mantenha o corpo alinhado. Faça 20 s de cada lado por ciclo."]]},
+ {day:"Terça",focus:"Glúteo máximo + core",ex:[["Ponte de glúteo","Eleve a pelve contraindo os glúteos, sem hiperestender a lombar."],["Bird dog","Estenda braço e perna opostos, mantendo a pelve estável."],["Fire hydrant","Em quatro apoios, abra o joelho para o lado sem inclinar o tronco."],["Reverse crunch","Aproxime suavemente os joelhos do tronco, sem embalo."]]},
+ {day:"Quarta",focus:"Core profundo + estabilidade",ex:[["Prancha frontal","Mantenha costelas e pelve alinhadas; não deixe a lombar afundar."],["Ponte marchando","Na ponte, tire um pé do chão de cada vez sem deixar a pelve oscilar."],["Clamshell","De lado, abra o joelho mantendo os pés juntos e a pelve empilhada."],["Hollow hold adaptado","Mantenha o abdômen ativo e a lombar controlada; dobre os joelhos se necessário."]]},
+ {day:"Quinta",focus:"Glúteos + estabilidade unilateral",ex:[["Ponte unilateral","Eleve a pelve com uma perna apoiada. Alterne os lados a cada ciclo."],["Abdução em pé","Afaste a perna lateralmente sem inclinar o tronco; alterne os lados."],["Bird dog","Controle o movimento sem girar a pelve."],["Prancha lateral","Faça 20 s de cada lado por ciclo, mantendo o alinhamento."]]},
+ {day:"Sexta",focus:"Cadeia posterior + core",ex:[["Hip hinge","Leve o quadril para trás com coluna neutra e joelhos levemente flexionados."],["Ponte de glúteo","Suba até alinhar tronco e coxas, contraindo os glúteos."],["Dead bug","Movimente membros opostos sem perder o controle do tronco."],["Fire hydrant","Abra o joelho lateralmente sem rodar a pelve."]]}
+];
+const keys=["seg","ter","qua","qui","sex"];
+const today=new Date().getDay(); let selected=today>=1&&today<=5?today-1:0;
+const $=id=>document.getElementById(id);
+const storeKey="strongbase2027-v1";
+let data=JSON.parse(localStorage.getItem(storeKey)||"{}");
+function dateKey(d=new Date()){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function save(){localStorage.setItem(storeKey,JSON.stringify(data))}
+function getDayData(){return data[dateKey()]||{push:[false,false,false],checks:[false,false,false,false],done:false}}
+function setDayData(v){data[dateKey()]=v;save()}
+function render(){
+ $("tabs").innerHTML=plans.map((p,i)=>`<button class="tab ${i===selected?"active":""}" data-i="${i}">${["SEG","TER","QUA","QUI","SEX"][i]}</button>`).join("");
+ document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{selected=+b.dataset.i;render()});
+ const p=plans[selected];$("todayTitle").textContent=p.day;$("todayFocus").textContent=p.focus;$("focusTitle").textContent=p.focus;
+ const d=getDayData();
+ $("exerciseList").innerHTML=p.ex.map((e,i)=>`<div class="exercise"><div class="num">${i+1}</div><div class="exbody"><b>${e[0]}</b><small>${e[1]}</small><small style="color:#c8f169;margin-top:5px">2 ciclos · 40 s trabalho / 20 s troca</small></div><input class="tick excheck" type="checkbox" data-i="${i}" ${d.checks[i]?"checked":""} aria-label="Concluir ${e[0]}"></div>`).join("");
+ document.querySelectorAll(".excheck").forEach(c=>c.onchange=()=>{let x=getDayData();x.checks[+c.dataset.i]=c.checked;setDayData(x);renderHistory()});
+ document.querySelectorAll(".pushcheck").forEach(c=>{c.checked=!!d.push[+c.dataset.set];c.onchange=()=>{let x=getDayData();x.push[+c.dataset.set]=c.checked;setDayData(x);renderHistory()}});
+ $("completeBtn").textContent=d.done?"Treino concluído ✓":"Concluir treino de hoje";
+ $("completeBtn").onclick=()=>{let x=getDayData();x.done=!x.done;setDayData(x);render();};
+ renderHistory();
+}
+function mondayOf(d){let x=new Date(d);let day=(x.getDay()+6)%7;x.setDate(x.getDate()-day);x.setHours(0,0,0,0);return x}
+function renderHistory(){
+ let start=mondayOf(new Date()),count=0,html="";
+ for(let i=0;i<5;i++){let dt=new Date(start);dt.setDate(start.getDate()+i);let k=dateKey(dt),done=!!(data[k]&&data[k].done);if(done)count++;html+=`<div class="daydot"><b>${["SEG","TER","QUA","QUI","SEX"][i]}</b><span>${done?"✓":"·"}</span></div>`}
+ $("history").innerHTML=html;$("weekCount").textContent=count+"/5 dias";
+}
+let remaining=480,elapsed=0,interval=null,audioCtx=null;
+function beep(freq=800,duration=160){
+ try{
+  audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==="suspended") audioCtx.resume();
+  const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+  osc.type="sine";osc.frequency.value=freq;gain.gain.setValueAtTime(0.0001,audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(0.18,audioCtx.currentTime+0.015);
+  gain.gain.exponentialRampToValueAtTime(0.0001,audioCtx.currentTime+duration/1000);
+  osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+duration/1000+0.03);
+ }catch(e){}
+}
+function fmt(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+function drawTimer(){ $("timer").textContent=fmt(remaining);$("bar").style.width=(elapsed/480*100)+"%";let block=Math.min(3,Math.floor(elapsed/120));let phase=elapsed%120;let cycle=Math.floor(phase/60)+1;let active=phase%60<40;$("timerLabel").textContent=elapsed>=480?"Sessão finalizada":plans[selected].ex[block][0];$("timerDetail").textContent=elapsed>=480?"Muito bem. Registre sua sessão!":`Exercício ${block+1} de 4 · ciclo ${cycle}/2 · ${active?"trabalho":"troca/descanso"}`;}
+function stopTimer(){if(interval){clearInterval(interval);interval=null} $("startTimer").textContent="Continuar"}
+$("startTimer").onclick=()=>{if(interval){stopTimer();return}if(remaining===0){remaining=480;elapsed=0}try{audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();audioCtx.resume()}catch(e){} $("startTimer").textContent="Pausar";interval=setInterval(()=>{remaining--;elapsed++;drawTimer();if(remaining>0&&elapsed%60===40)beep(620,180);else if(remaining>0&&elapsed%60===0)beep(950,180);if(remaining<=0){beep(1100,350);stopTimer();$("startTimer").textContent="Recomeçar"}},1000)};
+$("resetTimer").onclick=()=>{stopTimer();remaining=480;elapsed=0;$("startTimer").textContent="Iniciar 8 min";drawTimer()};
+render();drawTimer();
+</script>
+</body></html>
